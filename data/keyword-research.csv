@@ -1,0 +1,34 @@
+"# Sample / concept keyword research for ClearFlow Plumbing Co. (fictional). No search volumes or cost-per-click figures are stated, because this campaign was never run and inventing market numbers would be misleading. Priorities are planning judgement based on buying intent."
+Keyword,Match Type,Intent Group,Ad Group,Landing Page,Priority,Notes
+emergency plumber near me,Exact,Emergency / transactional,Emergency Plumber,/emergency-plumber/,High,Launch set
+24 hour plumber,Exact,Emergency / transactional,Emergency Plumber,/emergency-plumber/,High,Launch set
+emergency plumbing service,Phrase,Emergency / transactional,Emergency Plumber,/emergency-plumber/,High,Launch set
+plumber near me open now,Phrase,Emergency / transactional,Emergency Plumber,/emergency-plumber/,Medium,Add after launch data
+burst pipe repair,Exact,Emergency / transactional,Burst Pipe,/burst-pipe-repair/,High,Launch set
+burst water pipe plumber,Phrase,Emergency / transactional,Burst Pipe,/burst-pipe-repair/,Medium,Add after launch data
+water leak emergency repair,Phrase,Emergency / transactional,Burst Pipe,/burst-pipe-repair/,Medium,Add after launch data
+blocked drain emergency,Exact,Emergency / transactional,Blocked Drain Emergency,/blocked-drains/,High,Launch set
+drain unblocking service,Phrase,Service / transactional,Drain Cleaning,/drain-cleaning/,High,Launch set
+blocked drain plumber,Exact,Service / transactional,Drain Cleaning,/drain-cleaning/,High,Launch set
+drain cleaning cost,Phrase,Price research,Drain Cleaning,/drain-cleaning/#pricing,Medium,Add after launch data
+cctv drain inspection,Phrase,Service / transactional,Drain Cleaning,/drain-cleaning/,Medium,Add after launch data
+water heater repair,Exact,Service / transactional,Water Heaters,/water-heaters/,High,Launch set
+water heater replacement,Exact,Service / transactional,Water Heaters,/water-heaters/,High,Launch set
+hot water system installation,Phrase,Service / transactional,Water Heaters,/water-heaters/,Medium,Add after launch data
+no hot water plumber,Phrase,Problem / urgent,Water Heaters,/water-heaters/,Medium,Add after launch data
+leak detection plumber,Exact,Service / transactional,Leak Repair,/leak-repair/,High,Launch set
+tap leak repair,Phrase,Service / transactional,Leak Repair,/leak-repair/,Medium,Add after launch data
+toilet repair plumber,Phrase,Service / transactional,Leak Repair,/leak-repair/,Medium,Add after launch data
+bathroom plumbing renovation,Phrase,Project / research,Bathroom Plumbing,/bathroom-plumbing/,Medium,Add after launch data
+bathroom plumber quote,Phrase,Price research,Bathroom Plumbing,/bathroom-plumbing/#quote,Medium,Add after launch data
+licensed plumber near me,Phrase,Trust / transactional,Emergency Plumber,/emergency-plumber/,Medium,Add after launch data
+plumber call out fee,Phrase,Price research,Emergency Plumber,/emergency-plumber/#pricing,Low,Test later
+same day plumber,Exact,Urgent / transactional,Emergency Plumber,/emergency-plumber/,High,Launch set
+residential plumber service,Phrase,Service / transactional,Core Services — General,/services/,Low,Test later
+commercial plumber,Phrase,B2B / transactional,Core Services — General,/commercial/,Low,Test later
+gas plumber near me,Phrase,Service / transactional,Water Heaters,/water-heaters/,Medium,Add after launch data
+sewer line repair,Phrase,Service / transactional,Drain Cleaning,/drain-cleaning/,Medium,Add after launch data
+how to unblock a drain,Broad (excluded),DIY / informational,Negative list,—,Exclude,Negative keyword from day one
+plumber jobs,Broad (excluded),Employment,Negative list,—,Exclude,Negative keyword from day one
+plumbing course,Broad (excluded),Education,Negative list,—,Exclude,Negative keyword from day one
+free plumbing advice,Broad (excluded),DIY / informational,Negative list,—,Exclude,Negative keyword from day one
